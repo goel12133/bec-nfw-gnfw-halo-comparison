@@ -111,3 +111,9 @@ The core result of this analysis is the Bayesian evidence difference (Δln Z) of
 
 
 
+
+## Revised analysis (R1)
+
+The code and per-galaxy results for the revised version of the paper are in
+[`revision/`](revision/). The scripts in the repository root are those of the
+first submitted version and are kept for reference.
